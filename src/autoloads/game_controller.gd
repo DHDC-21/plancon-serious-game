@@ -37,6 +37,7 @@ func start_game(lista_de_fases: Array[QuestionModel], qtde_fases: int) -> void:
 	fases.shuffle()
 	fases.resize(qtde_fases_a_responder)
 	index_atual = 0
+	acertos = 0
 
 	carregar_pergunta_atual()
 
