@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://de1nlxtgotfys"
-path="res://.godot/imported/fluxograma-engine-colunas-associacao.drawio.png-5e2c33479c0cb6b550c7daaf5c8b23fc.ctex"
+path="res://.godot/imported/fluxograma-engine-colunas-associacao.drawio.png-23d29f7d4456c8e5289f1a78b1bb5579.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://docs/fluxogramas(antigo)/fluxograma-engine-colunas-associacao.drawio.png"
-dest_files=["res://.godot/imported/fluxograma-engine-colunas-associacao.drawio.png-5e2c33479c0cb6b550c7daaf5c8b23fc.ctex"]
+source_file="res://docs/fluxogramas/backups/fluxograma-engine-colunas-associacao.drawio.png"
+dest_files=["res://.godot/imported/fluxograma-engine-colunas-associacao.drawio.png-23d29f7d4456c8e5289f1a78b1bb5579.ctex"]
 
 [params]
 
